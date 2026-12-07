@@ -1,5 +1,7 @@
 # Adresteki Hafıza
 
+[![İndirme sayısı](https://img.shields.io/github/downloads/mfarukbulbul-code/adresteki-hafiza/total?label=%C4%B0ndirme%20say%C4%B1s%C4%B1&color=brightgreen&style=for-the-badge&cacheSeconds=300)](https://github.com/mfarukbulbul-code/adresteki-hafiza/releases)
+
 Bulunduğunuz sokağın ve adresin hafızasını keşfetmenizi sağlayan Android uygulaması.
 TÜBİTAK 2204-B Ortaokul Öğrencileri Araştırma Projeleri kapsamında, Bahçelievler Kumport Ortaokulu öğrencileri tarafından geliştirilmiştir.
 
